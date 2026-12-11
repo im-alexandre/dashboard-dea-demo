@@ -1,0 +1,15 @@
+.git
+.pytest_cache/
+.context/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.csv
+*.ipynb
+.streamlit/
+.ruff_cache/
+tests/
+ententer_extrato_fi/
